@@ -8,7 +8,12 @@
 5. Adjuntar el archivo Asset como adjunto (este archivo es el que descargara el actualizador)
 
 ## Creacion del archivo Asset (zip que bajara el actualizador o autoupdate)
-1. Me bajo el ultimo asset del release que esta publicado al momento
+1. Hay 2 formas de crearlo
+
+a- En la carepta del tag Borrar Carpetas (Logs, Codigos) Borrar Archivos (.gitignore, .gitattributes, readme.md) y todo archivo que no sea necesario para el juego mas si para desarrollar.
+
+b- Me bajo el ultimo asset del release que esta publicado al momento el cual en teoria ya tendria que estar limpio sin todos esos archivos.
+
 2. Reemplazo el archivo de INIT/config.ini por el ultimo modificado para esta version
 3. Agrego nuevo binario compilado (Argentum.exe caso cliente por ejemplo) a la carpeta del release.
 5. Creo un archivo zip con todos los archivos en el root con el mismo nombre del branch 
