@@ -12,3 +12,5 @@
 2. Reemplazo el archivo de INIT/config.ini por el ultimo modificado para esta version
 3. Agrego nuevo binario compilado (Argentum.exe caso cliente por ejemplo) a la carpeta del release.
 5. Creo un archivo zip con todos los archivos en el root con el mismo nombre del branch 
+
+Importante: No crear el archivo ZIP dentro de OSX ya que el crearlo en el sistema operativo de Macintosh los archivos con ñ se vuelven corruptos
