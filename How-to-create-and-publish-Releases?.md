@@ -7,7 +7,7 @@
 4. En Tag Version ponemos el Tag deseado, en el titulo ponemos el mismo nombre que el TAG y por ultimo en la descripción ponemos los cambios que estamos introduciendo en el release.
 5. Adjuntar el archivo Asset como adjunto (este archivo es el que descargara el actualizador)
 
-## Creacion del archivo Asset (zip que bajara el actualizado o autoupdate)
+## Creacion del archivo Asset (zip que bajara el actualizador o autoupdate)
 1. Me bajo el ultimo asset del release que esta publicado al momento
 2. Reemplazo el archivo de INIT/config.ini por el ultimo modificado para esta version
 3. Agrego nuevo binario compilado (Argentum.exe caso cliente por ejemplo) a la carpeta del release.
