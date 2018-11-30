@@ -5,7 +5,7 @@
 2. Dentro del branch master (o el que se requiera) crear un nuevo Tag con nombre semantic versioning (en este caso seria la v.0.13.3.1.5)
 3. En GitHub vamos a la sección Releases y hacemos click en Draft New Release
 4. En Tag Version ponemos el Tag deseado, en el titulo ponemos el mismo nombre que el TAG y por ultimo en la descripción ponemos los cambios que estamos introduciendo en el release.
-5. Adjuntar el archivo Asset como adjunto (este archivo es el que descargara el actualizador)
+5. Adjuntar el archivo Asset en el release (este archivo es el que descargara el actualizador)
 
 ## Creacion del archivo Asset (zip que bajara el actualizador o autoupdate)
 1. Hay 2 formas de crearlo
