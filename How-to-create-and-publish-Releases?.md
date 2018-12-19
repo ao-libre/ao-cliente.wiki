@@ -10,7 +10,7 @@
 ## Creacion del archivo Asset (zip que bajara el actualizador o autoupdate)
 1. Hay 2 formas de crearlo
 
-a- En la carepta del tag Borrar Carpetas (Logs, Codigos) Borrar Archivos (.gitignore, .gitattributes, readme.md) y todo archivo que no sea necesario para el juego mas si para desarrollar.
+a- En la carpeta del tag Borrar Carpetas (Logs, Codigos) Borrar Archivos (.gitignore, .gitattributes, readme.md) y todo archivo lo que no sea necesario para el juego mas si para desarrollar.
 
 b- Me bajo el ultimo asset del release que esta publicado al momento el cual en teoria ya tendria que estar limpio sin todos esos archivos.
 
